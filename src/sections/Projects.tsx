@@ -27,8 +27,38 @@ const projects = [
     github: "https://github.com/harshal-269/Worker-Management",
     live: "http://workermanagement.vercel.app/",
   },
+
   {
     number: "02",
+    title: "DEVTracker",
+    category: "Full Stack Developer Analytics Platform",
+    description:
+      "A developer productivity and analytics platform designed to centralize coding activity, track development progress, and provide meaningful insights through GitHub and LeetCode integrations.",
+    features: [
+      "GitHub and LeetCode analytics integration",
+      "Developer activity tracking and visual dashboards",
+      "Personal workspace and progress management",
+      "Secure authentication with JWT and Google OAuth",
+      "Coding goals and productivity insights",
+      "Centralized developer performance tracking",
+    ],
+    technologies: [
+      "Java",
+      "Spring Boot",
+      "React",
+      "TypeScript",
+      "MySQL",
+      "Spring Security",
+      "JWT",
+      "GitHub API",
+      "REST API",
+    ],
+    github: "https://github.com/harshal-269/DEVTracker",
+    live: "https://devtracker-hd.vercel.app/",
+  },
+
+  {
+    number: "03",
     title: "NexDrive",
     category: "Full Stack Web Application",
     description:
