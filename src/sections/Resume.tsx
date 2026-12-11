@@ -38,7 +38,7 @@ const Resume = () => {
           <div className="mt-9 flex flex-wrap justify-center gap-4">
             <a
               href="/resume.pdf"
-              download="Harshal_Darandale_Resume.pdf"
+              download="https://drive.google.com/file/d/1knVH1gHrQIMk3nfxC8kW5fLMdD_nAAEJ/view?usp=drivesdk"
               className="inline-flex items-center gap-2 rounded-lg bg-slate-900 px-6 py-3.5 text-sm font-medium text-white transition hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500"
             >
               <Download size={18} />
