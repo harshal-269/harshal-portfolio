@@ -28,8 +28,47 @@ const projects = [
     live: "http://workermanagement.vercel.app/",
   },
 
+  
+
+{
+  number: "02",
+  title: "NexDrive",
+  category: "Cloud-Based File Storage Platform",
+  description:
+    "A cloud-based file storage platform built using microservices architecture, featuring secure authentication, file management, and scalable cloud storage.",
+
+  features: [
+    "Microservices architecture",
+    "JWT authentication and Google OAuth 2.0",
+    "File upload, download, and management",
+    "Cloud object storage integration",
+    "Independent backend service deployment",
+  ],
+
+  technologies: [
+    "Java 21",
+    "Spring Boot",
+    "Spring Security",
+    "Spring Data JPA",
+    "JWT",
+    "OAuth 2.0",
+    "React",
+    "TypeScript",
+    "MySQL / TiDB Cloud",
+    "Cloudflare R2",
+    "Docker",
+    "Render",
+    "Vercel",
+  ],
+
+  github: "https://github.com/harshal-269/NexDrive",
+  live: "https://nexdrive-20.vercel.app/",
+},
+
+
+
   {
-    number: "02",
+    number: "03",
     title: "DEVTracker",
     category: "Full Stack Developer Analytics Platform",
     description:
@@ -55,29 +94,6 @@ const projects = [
     ],
     github: "https://github.com/harshal-269/DEVTracker",
     live: "https://devtracker-hd.vercel.app/",
-  },
-
-  {
-    number: "03",
-    title: "NexDrive",
-    category: "Full Stack Web Application",
-    description:
-      "A web application project built using a modern React frontend and Java Spring Boot backend. Explore the repository to see its implementation and features.",
-    features: [
-      "React-based frontend",
-      "Spring Boot backend",
-      "REST API integration",
-      "Modern application architecture",
-    ],
-    technologies: [
-      "Java",
-      "Spring Boot",
-      "React",
-      "TypeScript",
-      "MySQL",
-    ],
-    github: "https://github.com/harshal-269/NexDrive",
-    live: null,
   },
 ];
 
