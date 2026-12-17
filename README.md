@@ -64,7 +64,8 @@ A full-stack web application built using React and Java Spring Boot.
 - REST API integration.
 - Modern application architecture.
 
-**GitHub Repository:** [NexDrive](https://github.com/harshal-269/NexDrive)
+- **Live Demo:** [nexdrive-20.vercel.app](https://nexdrive-20.vercel.app/)
+- **GitHub Repository:** [NexDrive](https://github.com/harshal-269/NexDrive)
 
 ## Getting Started
 
