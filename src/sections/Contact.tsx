@@ -11,7 +11,7 @@ import {
   AlertCircle,
 } from "lucide-react";
 
-const FORM_ENDPOINT = "https://formspree.io/f/xyeerpkr";
+const FORM_ENDPOINT = "https://formspree.io/f/xqpbdaoa";
 
 const Contact = () => {
   const [status, setStatus] = useState<
